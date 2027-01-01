@@ -8,13 +8,13 @@
 
 ### 1. *The Room* Series — Fireproof Games
 - **Category:** Tactile 3D mechanical puzzle-box / escape-room franchise (mobile-first starting 2012, expanded to PC/Steam and consoles).
-- **Verified Product Fact:** Official studio & storefront pages: [fireproofgames.com](https://www.fireproofgames.com/) and [The Room on Steam](https://store.steampowered.com/app/288160/The_Room/).
+- **Verified Product Fact:** Specific storefront page: [The Room on Steam](https://store.steampowered.com/app/288160/The_Room/) *(HTTP 200)*. Studio homepage *(identifier only, not claim evidence)*: [fireproofgames.com](https://www.fireproofgames.com/).
 - **Historical Sales Disclosure (Dated):** Industry press (*MCV/Develop*, *Game Developer*) reported in **October 2016** that Fireproof Games disclosed surpassing **11.5 million copies** across *The Room* series up to that point (following the original December 2012 release). `[NEEDS VERIFICATION — original MCV/Game Developer article URLs returned non-200 or were not archived directly during this audit; re-check live link before investor/deck citation.]`
 - **Current Lifetime Sales / Revenue:** Not publicly verified here. Do **not** cite extrapolated lifetime numbers without a newer official Fireproof Games announcement.
 
 ### 2. *Rusty Lake* / *Cube Escape* — Rusty Lake
 - **Category:** Atmospheric 2D point-and-click escape-room anthology connected by a recurring surreal storyline (mobile, PC/Steam, web origins).
-- **Verified Product Fact:** Official studio catalog at [rustylake.com](https://www.rustylake.com/) (note: domain returned HTTP `403` to automated checks; accessible in standard browsers).
+- **Studio Identifier:** [rustylake.com](https://www.rustylake.com/) *(generic studio homepage identifier only; returned HTTP `403` to automated checks — accessible in standard browsers)*.
 - **Reported Downloads (Dated, Developer Statement):** In coverage by *PocketGamer.biz*, co-founder Robin Ras stated that Rusty Lake's **free** mobile portfolio on Android and iOS had surpassed **75 million downloads**. `[NEEDS VERIFICATION — confirm exact article URL and publication date on pocketgamer.biz before external citation.]`
 - **Reported Engagement (Historical):** *Game Developer* previously reported studio figures citing roughly **80,000 daily active users** with **10–15 minute** average sessions. `[NEEDS VERIFICATION — confirm exact publication year.]`
 - **Caveat:** Free mobile *downloads* are **not** equivalent to paying customers or revenue, and should never be compared 1:1 against paid game sales.
@@ -26,8 +26,9 @@
 
 ### 4. *Umoja: The Game* — Jiwe Studios (Kenya)
 - **Category:** Kenyan historical narrative adventure exploring stories of resistance to slavery along the Swahili Coast across nine coastal locations, blending storytelling, flashbacks, and mini-games.
-- **Verified Institutional Fact:** Developed by **Jiwe Studios** ([jiwe.studio](https://jiwe.studio/)) in partnership with **SOAS University of London** ([soas.ac.uk](https://www.soas.ac.uk/)), **Pwani University**, the **UNESCO Regional Office for Eastern Africa** ([unesco.org](https://www.unesco.org/)), and coastal communities (including Takaungu, Witu, Kipini, and Mancini). Research drew on ethnographic work and 25 community-led narratives.
-- **Distribution:** Listed on Google Play (published by Jiwe Studios; automated curl returned `404` for a guessed package ID, so verify the exact live Play Store URL manually in browser before linking publicly `[NEEDS VERIFICATION]`).
+- **Partner & Studio Identifiers *(generic homepages only — NOT direct evidence for project-specific claims)*:** **Jiwe Studios** ([jiwe.studio](https://jiwe.studio/)), **SOAS University of London** ([soas.ac.uk](https://www.soas.ac.uk/)), and **UNESCO** ([unesco.org](https://www.unesco.org/)).
+- **Project Details *(Secondary Source — `[NEEDS VERIFICATION]`)*:** Secondary coverage describes development in partnership with SOAS University of London, Pwani University, the UNESCO Regional Office for Eastern Africa, and coastal communities (including Takaungu, Witu, Kipini, and Mancini), drawing on ethnographic work and 25 community-led narratives across nine coastal locations. Direct UNESCO/SOAS/Jiwe project article URLs still need retrieval and verification before external citation.
+- **Distribution:** Reported on Google Play (published by Jiwe Studios; automated curl returned `404` for a guessed package ID, so verify the exact live Play Store URL manually in browser before linking publicly `[NEEDS VERIFICATION]`).
 - **Downloads / Revenue:** No verified public commercial sales or revenue data available in this audit.
 - **Explicit Positioning Note:** *Umoja* demonstrates active Kenyan heritage game development supported by academic and community partnerships. **CHOCHA is NOT the first Kenyan historical game** and must never be marketed as such.
 

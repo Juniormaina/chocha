@@ -23,7 +23,7 @@
 
 ### Engineering, Research, QA & Execution
 10. **[TECHNICAL_ARCHITECTURE.md](./TECHNICAL_ARCHITECTURE.md)** — Complete repository audit (`AUD-01`–`AUD-15`), exact file/count inventory, dependency check, lean React/Vite evolution plan, and deployment assumptions.
-11. **[HISTORICAL_RESEARCH_AND_CULTURAL_INTEGRITY.md](./HISTORICAL_RESEARCH_AND_CULTURAL_INTEGRITY.md)** — Direct source registry (`SRC-01`–`SRC-11`), prototype fact-check fixes (1963 vs. 1964, flag spears, M-Pesa STK vs. `*334#`, SGR elevations, Kipchoge World Athletics distinction), and cultural review gate.
+11. **[HISTORICAL_RESEARCH_AND_CULTURAL_INTEGRITY.md](./HISTORICAL_RESEARCH_AND_CULTURAL_INTEGRITY.md)** — Tiered source registry (`SRC-01`–`SRC-11`: directly verified, secondary source, needs verification), prototype fact-check fixes (1963 vs. 1964, flag spears, M-Pesa STK vs. `*334#`, SGR elevations, Kipchoge World Athletics distinction), and cultural review gate.
 12. **[PRODUCT_ROADMAP.md](./PRODUCT_ROADMAP.md)** — 8-milestone roadmap from documentation & concept validation through first public release and Case 02 evaluation, with acceptance criteria and explicit exclusions.
 13. **[QA_AND_PLAYTEST_STRATEGY.md](./QA_AND_PLAYTEST_STRATEGY.md)** — Automated test baseline (`tsc`, `vite build`, Vitest, Playwright), silent human playtest protocol, device/accessibility matrix, and release gate.
 

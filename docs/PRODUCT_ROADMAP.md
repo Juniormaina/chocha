@@ -26,7 +26,7 @@ M1: Docs & Validation → M2: Prototype Corrections → M3: Core Gameplay Polish
 ## Milestone 1 — Documentation & Concept Validation
 - **Deliverables:**
   - Complete root `README.md` and 13-file `docs/` blueprint grounded in the audited repository.
-  - Verified source registry (`SRC-01`–`SRC-11`) and competitor fact-vs-strategy separation.
+  - Tiered source registry (`SRC-01`–`SRC-11`, separating directly verified claims, secondary sources, and unresolved items) and competitor fact-vs-strategy separation.
   - Founder sign-off on P0 unresolved decisions in [`DECISIONS_AND_OPEN_QUESTIONS.md`](./DECISIONS_AND_OPEN_QUESTIONS.md) (`D-01` brand, `D-02` name clearance, `D-04` target audience, `D-05` first release scope).
 - **Dependencies:** None.
 - **Acceptance Criteria:**
@@ -81,7 +81,7 @@ M1: Docs & Validation → M2: Prototype Corrections → M3: Core Gameplay Polish
     - Update simplified flag SVG in `ArtifactModal.tsx:41–52` to include symmetrical **shield and crossed white spears**.
     - Apply resolved **March 6, 2007 M-Pesa framing** (`D-08`: STK menu simulation or explicit modern-vs-2007 note).
     - Verify and correct **SGR station elevations** (`Syokimau` vs. Nairobi city; `Miritini` vs. `0 m`).
-    - Clarify **Eliud Kipchoge's Oct 12, 2019 `1:59:40`** run as an unofficial exhibition challenge, not an official World Athletics world record.
+    - Verify via direct World Athletics and INEOS 1:59 sources (`SRC-09`) and clarify **Eliud Kipchoge's Oct 12, 2019 `1:59:40`** run as an unofficial exhibition challenge, not an official World Athletics world record.
     - Verify matatu corridors (`046 · 111 · 033`) and Wangari Maathai quote attribution with local Kenyan reviewers.
   - *(Conditional on `D-05` = Option B)* Add lightweight **Unsent Ledger** narrative thread (Muthoni, Tariq, Ndegwa notes, optional Evidence Board, hidden Acacia Seals, and alternate endings).
 - **Dependencies:** M1 decisions `D-03` and `D-08`; availability of 2 Kenyan cultural reviewers.
