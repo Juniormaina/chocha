@@ -1,77 +1,88 @@
 # CHOCHA — Competitive & Market Analysis
 
-> **Evidence Note:** Public performance figures cited below reflect widely reported industry trackers and publisher disclosures gathered during research; exact lifetime numbers vary across storefronts and dates.
+> **Evidence Standard:** Verified facts are separated from estimates and strategic hypotheses. No claim of market size, profit margin, or lifetime revenue is presented without a direct verifiable source. Dates reflect when each figure was reported.
 
 ---
 
-## 1. Genre Context & Comparable Titles
+## 1. Comparable Games & Verified Facts
 
-Narrative puzzle, escape-room, and deduction games occupy one of the **highest-margin, longest-tail indie categories** because spoiler-averse fans drive strong word-of-mouth rather than relying on massive paid ad budgets.
+### 1. *The Room* Series — Fireproof Games
+- **Category:** Tactile 3D mechanical puzzle-box / escape-room franchise (mobile-first starting 2012, expanded to PC/Steam and consoles).
+- **Verified Product Fact:** Official studio & storefront pages: [fireproofgames.com](https://www.fireproofgames.com/) and [The Room on Steam](https://store.steampowered.com/app/288160/The_Room/).
+- **Historical Sales Disclosure (Dated):** Industry press (*MCV/Develop*, *Game Developer*) reported in **October 2016** that Fireproof Games disclosed surpassing **11.5 million copies** across *The Room* series up to that point (following the original December 2012 release). `[NEEDS VERIFICATION — original MCV/Game Developer article URLs returned non-200 or were not archived directly during this audit; re-check live link before investor/deck citation.]`
+- **Current Lifetime Sales / Revenue:** Not publicly verified here. Do **not** cite extrapolated lifetime numbers without a newer official Fireproof Games announcement.
 
-| Title / Studio | Sub-Genre | Reported Scale / Traction | Key Lesson for CHOCHA |
-| :--- | :--- | :--- | :--- |
-| ***The Room* series** (Fireproof Games) | Tactile 3D mechanical escape boxes | Pioneered premium mobile-first puzzle boxes; early franchise milestones crossed **11.5M+ copies/downloads** across mobile/PC before later sequels. | **Tactile obsession wins.** Even simple locks feel unforgettable when dials, latches, and sound respond crisply. |
-| ***Rusty Lake* / *Cube Escape*** (Rusty Lake) | Surreal 2D point-and-click escape anthology | Multi-million player catalog across mobile & Steam; *The Past Within* demonstrated breakout demand for **asymmetric 2-player co-op** puzzles. | **Shared universe power.** Compact, atmospheric chapters connected by recurring motifs create ferocious cult loyalty and theory videos. |
-| ***The Case of the Golden Idol*** (Color Gray Games / Playstack) | Historical deduction mystery | Overwhelmingly Positive Steam reception (~98% across 11,000+ reviews); tracking estimates ~350k–500k+ Steam copies prior to broader expansion. | **Deduction beats busywork.** Players crave feeling smart by connecting conflicting clues on screen, not hunting random pixels. |
-| ***Umoja*** (Jiwe Studios, Kenya) | Kenyan historical narrative adventure | Collaborative project with SOAS, Pwani University, UNESCO Eastern Africa, and Swahili Coast communities; released on Google Play. | **Authenticity earns respect.** Regional stories deserve scholarly care and living agency — and proves real appetite exists for Kenyan historical games. |
+### 2. *Rusty Lake* / *Cube Escape* — Rusty Lake
+- **Category:** Atmospheric 2D point-and-click escape-room anthology connected by a recurring surreal storyline (mobile, PC/Steam, web origins).
+- **Verified Product Fact:** Official studio catalog at [rustylake.com](https://www.rustylake.com/) (note: domain returned HTTP `403` to automated checks; accessible in standard browsers).
+- **Reported Downloads (Dated, Developer Statement):** In coverage by *PocketGamer.biz*, co-founder Robin Ras stated that Rusty Lake's **free** mobile portfolio on Android and iOS had surpassed **75 million downloads**. `[NEEDS VERIFICATION — confirm exact article URL and publication date on pocketgamer.biz before external citation.]`
+- **Reported Engagement (Historical):** *Game Developer* previously reported studio figures citing roughly **80,000 daily active users** with **10–15 minute** average sessions. `[NEEDS VERIFICATION — confirm exact publication year.]`
+- **Caveat:** Free mobile *downloads* are **not** equivalent to paying customers or revenue, and should never be compared 1:1 against paid game sales.
 
----
+### 3. *The Case of the Golden Idol* — Color Gray Games / Playstack
+- **Category:** Historical deduction / investigative mystery game built around frozen illustrated scenes and fill-in-the-blank logic rather than traditional key-and-padlock puzzles.
+- **Verified Storefront Fact:** Available on Steam ([The Case of the Golden Idol on Steam](https://store.steampowered.com/app/1677770/The_Case_of_the_Golden_Idol/)). Steam store snippet displays an **"Overwhelmingly Positive"** user review tier (note: exact review counts fluctuate continuously as new reviews arrive; earlier search snapshots showed ~6,600+ to 11,000+ depending on edition/all-languages vs. English filter — **check live Steam page before quoting a number**).
+- **Sales Estimates (Third-Party Only):** Third-party tracker sites (e.g., Gamalytic) report **estimates** in the hundreds of thousands of Steam copies. Because third-party trackers are **not audited publisher disclosures**, do **not** present them as confirmed sales figures.
 
-## 2. Market Positioning & White Space
-
-```text
-                        HIGH MYSTERY / DEDUCTION DEPTH
-                                      ▲
-                                      │
-          Golden Idol                 │        [TARGET: CHOCHA]
-     (Deep deduction, niche art)      │   (Warm editorial craft, real Kenyan
-                                      │    eras, interconnected mystery, tactile)
-  ────────────────────────────────────┼────────────────────────────────────►
-    EUROPEAN / ABSTRACT SETTING       │       EAST AFRICAN / CULTURAL SETTING
-                                      │
-     The Room / Rusty Lake            │        Umoja (Jiwe Studios)
-   (Atmospheric, global appeal)       │   (Educational/heritage narrative focus)
-                                      │
-                                      ▼
-                          LIGHT / CASUAL PUZZLE LOOP
-```
-
-### Our Strongest Differentiation Opportunity
-**A stylish, spoiler-worthy Kenyan mystery-escape thriller built for the open web first — combining tactile *Rusty Lake / The Room* pacing with cross-era *Golden Idol* deduction.**
-
-1. **Unmistakable Setting:** Global mystery games heavily recycle Victorian mansions, gothic hospitals, and generic vaults. Nairobi's midnight telegraph rooms, matatu art culture, and savannah rail termini look and sound immediately fresh to international players — while sparking electric recognition among Kenyan and African diaspora players.
-2. **Zero-Friction Access (Web-First):** Opening a link on phone or laptop beats a 2 GB download wall, especially for social sharing via WhatsApp, X/Twitter, TikTok, and group chats in East Africa.
-3. **Entertainment First, Truth Grounded:** Avoids feeling like a stiff museum kiosk or school quiz while staying strictly accurate to verified Kenyan history.
+### 4. *Umoja: The Game* — Jiwe Studios (Kenya)
+- **Category:** Kenyan historical narrative adventure exploring stories of resistance to slavery along the Swahili Coast across nine coastal locations, blending storytelling, flashbacks, and mini-games.
+- **Verified Institutional Fact:** Developed by **Jiwe Studios** ([jiwe.studio](https://jiwe.studio/)) in partnership with **SOAS University of London** ([soas.ac.uk](https://www.soas.ac.uk/)), **Pwani University**, the **UNESCO Regional Office for Eastern Africa** ([unesco.org](https://www.unesco.org/)), and coastal communities (including Takaungu, Witu, Kipini, and Mancini). Research drew on ethnographic work and 25 community-led narratives.
+- **Distribution:** Listed on Google Play (published by Jiwe Studios; automated curl returned `404` for a guessed package ID, so verify the exact live Play Store URL manually in browser before linking publicly `[NEEDS VERIFICATION]`).
+- **Downloads / Revenue:** No verified public commercial sales or revenue data available in this audit.
+- **Explicit Positioning Note:** *Umoja* demonstrates active Kenyan heritage game development supported by academic and community partnerships. **CHOCHA is NOT the first Kenyan historical game** and must never be marketed as such.
 
 ---
 
-## 3. Distribution & Monetization Options (Future Evaluation)
+## 2. What Was Removed or Qualified from Earlier Drafts
 
-Do **not** lock monetization before Phase 1–2 proves retention and delight. Evaluate these lean models later:
-
-| Model | Fit for CHOCHA | Pros | Risks |
-| :--- | :--- | :--- | :--- |
-| **Free Pilot + Paid Anthology Cases** (*Recommended to test*) | *Nairobi Dispatch* free (or Chapter 1 free) as word-of-mouth engine; Case 02/03 paid (~$2–$5 local/regional pricing via M-Pesa/card/app stores). | Zero friction for virality; fair value aligned with hand-crafted quality. | Requires strong enough hook in Case 01 to convert readers/players. |
-| **Premium Bundle (Steam / itch.io / Mobile)** | Full Season 1 (3–4 connected cases) sold upfront. | Matches *The Room* / *Rusty Lake* player expectations; zero intrusive ads. | Higher upfront discovery hurdle without an existing audience. |
-| **Cultural / Institutional Partnerships** | Museum exhibitions, heritage showcases, festival installations (inspired by how regional projects partner thoughtfully). | Non-dilutive funding & cultural reach. | Risk of turning the game overly didactic — **editorial creative control must stay protected**. |
-| **Ads / Energy Timers** | *Not recommended.* | Short-term pennies. | Destroys immersion, breaks atmospheric trust, alienates puzzle fans. |
+In this second-pass audit, the following unsupported or imprecise claims were **removed or qualified**:
+1. **Removed:** *"one of the highest-margin, longest-tail indie categories"* — unsupported profitability claim; indie puzzle development margins vary widely and carry high art/design labor per hour of content.
+2. **Qualified:** *The Room* `11.5M+` milestone — explicitly dated to October 2016 and marked `[NEEDS VERIFICATION]` for direct press link archiving.
+3. **Qualified:** *Rusty Lake* `75M` figure — clarified as **free mobile downloads** (not sales/revenue) and flagged for exact article URL/date verification.
+4. **Qualified:** *The Case of the Golden Idol* Steam review counts & third-party sales estimates — stripped of unverified point-in-time counts; third-party trackers explicitly marked **estimates, not publisher disclosures**.
+5. **Removed:** Speculative visual scatter-plot positioning diagram placing competitors on subjective axes (replaced with clear fact-vs-strategy prose below).
+6. **Removed:** Specific unvalidated price anchor (`$2–$5`) presented as settled pricing — moved to [Founder Decisions](./DECISIONS_AND_OPEN_QUESTIONS.md) `[D-06]` for market testing.
 
 ---
 
-## 4. Key Risks & Mitigations
+## 3. Verified Competitor Facts vs. CHOCHA Strategic Opportunities
 
-| Risk | Likelihood | Impact | Mitigation |
+| Dimension | Competitor Evidence (Observed) | CHOCHA Strategic Opportunity *(Hypothesis to Test)* |
+| :--- | :--- | :--- |
+| **Setting & Cultural Context** | Leading global escape/mystery hits (*The Room*, *Rusty Lake*, *Golden Idol*) predominantly draw from European, gothic, or fictional retro settings. Regional pioneer *Umoja* centers Swahili Coast slavery-resistance history through an educational partnership lens. | Anchor entertainment-first mystery thrillers in **diverse Kenyan eras and urban/coastal/highland settings** — distinct both globally and from *Umoja*'s coastal resistance focus. |
+| **Historical Grounding** | *Golden Idol* uses fictional history; *Umoja* uses scholarly community-led heritage. | Pair **real, cited Kenyan historical backdrops** with clearly labeled **fictional mystery intrigue** — rewarding curiosity without turning gameplay into a textbook quiz. |
+| **Connected Multi-Era Mystery** | *Rusty Lake* demonstrates that recurring motifs and interconnected chapters drive long-term fan discussion and repeat engagement. | Weave recurring fictional objects, handwriting, and audio motifs across `1963 → 2004–2007 → 2017–2019` (and future cases), making players rethink earlier rooms. |
+| **Accessible Browser-First Delivery** | Major puzzle franchises commonly distribute via app stores and Steam. | Lead with **zero-install browser play** (desktop + mobile) for frictionless link-sharing via group chats and social platforms; validate retention *before* investing in store wrappers. |
+| **Investigation + Puzzle Integration** | *The Room* proves tactile mechanical pleasure; *Golden Idol* proves deduction pleasure. | Blend tactile, culturally native mechanisms (shortwave dial, mobile keypad, split-flap board) with an optional, lightweight **Evidence Board** linking contradictions. |
+
+---
+
+## 4. Target Audience Hypothesis `[NEEDS VERIFICATION]`
+
+No player analytics or surveys exist yet. Treat these as **hypotheses to test in Phase 1–2 playtests**:
+- **Kenyan urban & diaspora players** seeking stylish, accurate local storytelling without clichés.
+- **Global indie mystery / escape-room players** looking for fresh settings beyond standard Victorian/haunted-house tropes.
+- **Side-by-side social / streamer players** who enjoy screen-sharing deductions and spoiler-free result comparisons.
+
+*(No total addressable market [TAM] dollar estimate is fabricated here; market sizing should only be added if citing primary industry reports such as Newzoo / Data.ai / SteamDB methodology with dates and scopes.)*
+
+---
+
+## 5. Strategic & Commercial Risks
+
+| Risk | Likelihood | Impact | Practical Mitigation |
 | :--- | :---: | :---: | :--- |
-| **Scope Creep ("Open-World Escape Room")** | High | High | Lock Phase 1 strictly to polishing the 3 existing rooms before inventing Case 02 or backend servers. |
-| **Puzzle Frustration / Unfair Clues** | Medium | High | 3-clue fairness rule, 3-tier hint ladder, mandatory silent human playtests before launch. |
-| **Cultural Inaccuracy or Tone Miss** | Medium | High | Source registry, local Kenyan cultural reviewers, strict history-vs-fiction separation. |
-| **Art Bottleneck / Visual Drift** | Medium | Medium | Lock cohesive graphic-novel style guide; reuse modular scene overlay effects instead of generating dozens of redundant frames. |
-| **Low Replay / One-and-Done Churn** | Medium | Medium | Layered Acacia Seals, 3 alternate endings, shareable spoiler-free result card, serialized Case 02 cliffhanger. |
-| **Local Payment / Distribution Friction** | Medium | Low-Med | Web-first free Case 01 builds audience while evaluating M-Pesa-friendly web checkouts, itch.io, Google Play, and Steam for paid packs. |
+| **Scope Creep Before Validation** | High | High | Finish polishing and playtesting the 3-room *Nairobi Dispatch* prototype before building new chapters or backends. |
+| **Unfair / Repetitive Puzzle Design** | Medium | High | Apply [Puzzle Design Guidelines](./PUZZLE_DESIGN_GUIDELINES.md) and silent human playtesting. |
+| **Cultural or Historical Inaccuracy** | Medium | High | Fix all audit findings in [Historical Research](./HISTORICAL_RESEARCH_AND_CULTURAL_INTEGRITY.md) and engage local Kenyan reviewers. |
+| **Discoverability in a Crowded Indie Market** | High | Medium | Browser-first zero-install demo, memorable visual craft, Kenyan creator/press outreach, spoiler-free share cards. |
+| **Art Production Cost / Visual Consistency** | Medium | Medium | Reuse locked graphic-novel style rules and state overlays rather than generating excessive unique frames. |
+| **Unclear Monetization / Payment Friction** | Medium | Medium | Treat business model as an explicit unresolved founder decision (`D-06`); avoid ads/energy timers that break mystery immersion. |
 
 ---
 
-## 5. Related Documents
+## 6. Related Documents
 - [Project Vision](./PROJECT_VISION.md)
 - [Historical Research & Cultural Integrity](./HISTORICAL_RESEARCH_AND_CULTURAL_INTEGRITY.md)
+- [Decisions & Open Questions](./DECISIONS_AND_OPEN_QUESTIONS.md)
 - [Product Roadmap](./PRODUCT_ROADMAP.md)

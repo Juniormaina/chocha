@@ -22,7 +22,7 @@ Between **December 12, 1963** and **October 12, 2019**, someone repeatedly kept 
 
 Each message is stamped with the same tiny geometric mark — a **broken acacia ring** — and signed only **"The Night Clerk."**
 
-Why are you trapped inside these rooms? You are not merely "time-traveling." You are an **independent archivist / courier** reconstructing three moments where an important **civilian dispatch** — containing proof of who actually owned, protected, or preserved a vital piece of community heritage (land deeds? forgotten recordings? an unacknowledged citizen archive? — final MacGuffin decision tracked in [D-04](./DECISIONS_AND_OPEN_QUESTIONS.md)) — went missing before sunrise.
+Why are you trapped inside these rooms? You are not merely "time-traveling." You are an **independent archivist / courier** reconstructing three moments where an important **civilian dispatch** — containing proof of who actually owned, protected, or preserved a vital piece of community heritage (lost recordings? suppressed survey map? community archive? — unresolved MacGuffin tracked in [D-03](./DECISIONS_AND_OPEN_QUESTIONS.md)) — went missing before sunrise.
 
 > **Tone Guardrail:** Intriguing, warm, witty, suspenseful, and deeply human — closer to a clever heist/mystery thriller (*Knives Out* / *The Room* / *Golden Idol*) than grim misery or partisan politics. Celebrate ingenuity, memory, and community courage.
 

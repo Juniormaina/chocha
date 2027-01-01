@@ -1,7 +1,7 @@
 # CHOCHA — Project Vision & Product Positioning
 
 > **Status:** Strategic Blueprint — Proposal awaiting founder confirmation.  
-> **Current Implementation:** Single-adventure prototype titled **Nairobi Dispatch** (3 rooms, 10 implemented puzzle modules, client-side React/TypeScript/Vite). See [Technical Architecture](./TECHNICAL_ARCHITECTURE.md) for the exact repository audit.
+> **Current Implementation `[IMPLEMENTED]`:** Single-adventure prototype titled **Nairobi Dispatch** (3 rooms, 10 implemented puzzle components vs. `9 Tactile Puzzles` advertised, client-side React/TypeScript/Vite). See [Technical Architecture](./TECHNICAL_ARCHITECTURE.md) for the exact repository audit.
 
 ---
 
@@ -53,17 +53,19 @@ CHOCHA (Umbrella Brand & Adventure Anthology)
 
 | Architecture Option | Pros | Cons | Recommendation |
 | :--- | :--- | :--- | :--- |
-| **A. Shared Universe under CHOCHA** | Builds cumulative brand equity; enables recurring clues, objects, and characters across releases; natural community theory-crafting. | Requires careful canon tracking and continuity bible discipline. | **Recommended** — strongest long-term differentiation. |
+| **A. Shared Universe under CHOCHA** | Builds cumulative brand equity; enables recurring clues, objects, and characters across releases; natural community theory-crafting. | Requires careful canon tracking and continuity bible discipline. | Candidate if committing to 2+ linked adventures (not yet approved). |
 | **B. Independent Anthology under CHOCHA** | Zero continuity risk; each chapter can test wildly different tones/eras. | Weakens the "larger story" hook and cross-chapter payoff. | Viable fallback for standalone experimental mini-cases. |
 | **C. Single Product: Nairobi Dispatch** | Simplest near-term messaging; matches current repo branding. | Constrains expansion beyond Nairobi-specific stories. | Only recommended if scope stops at 1 standalone game. |
 
 ### Naming & Tone Notes
-- **CHOCHA** (Sheng / Kenyan urban slang conveying sparking excitement, energy, or getting hyped/fired up) is punchy, memorable, unmistakably East African, and short enough for wordmarks and app icons. Verify exact trademark availability and regional connotation sensitivity before public launch (tracked in [D-02](./DECISIONS_AND_OPEN_QUESTIONS.md)).
+- **CHOCHA** (Sheng / Kenyan urban slang conveying sparking excitement, energy, or getting hyped/fired up) is short, memorable, and distinctly East African. Final trademark clearance, domain availability, and cultural connotation checks remain pending (`[NEEDS VERIFICATION]` — see [D-02](./DECISIONS_AND_OPEN_QUESTIONS.md)).
 - Subtitle conventions should remain clean and literary: e.g., **Nairobi Dispatch** rather than mechanical tags (`CHOCHA_EP01_V2`).
 
 ---
 
-## 4. Target Audience & Player Personas
+## 4. Target Audience & Player Personas `[NEEDS VERIFICATION — Hypotheses]`
+
+> No live player analytics exist yet. Confirm primary audience focus in [D-04](./DECISIONS_AND_OPEN_QUESTIONS.md) and validate with Milestone 6 playtests.
 
 | Persona | Profile | Primary Motivation | Needs from CHOCHA |
 | :--- | :--- | :--- | :--- |

@@ -47,7 +47,7 @@ Maintain strict consistency across future chapters:
 
 ### Current State `[IMPLEMENTED]` (`src/game/sound.ts`)
 - Pure procedural **Web Audio API** synthesizer (zero external audio files, zero bandwidth cost).
-- **10 discrete SFX functions:** `playInspect`, `playClick`, `playFlapClack`, `playWrong`, `playPickup`, `playUnlock`, `playVictory`, `playDTMF`, `playPhoneBoot`, `playRadioTick`, `playStadiumChime` (11 exported sound triggers including `playVictory`).
+- **13 exported functions:** 2 mute helpers (`setMuted`, `isMuted`) + **11 SFX triggers** (`playInspect`, `playClick`, `playFlapClack`, `playWrong`, `playPickup`, `playUnlock`, `playVictory`, `playDTMF`, `playPhoneBoot`, `playRadioTick`, `playStadiumChime`).
 - **Gaps:**
   - Zero ambient room soundscapes.
   - Zero music or recurring narrative audio motif.
@@ -78,7 +78,7 @@ Maintain strict consistency across future chapters:
 - **Mobile Layout (`320px–768px`):**
   - Provide a compact **Room Switcher button/sheet** on mobile (currently hidden via `hidden sm:flex`).
   - Optional **"Landscape Recommended"** non-blocking inline tip on narrow portrait phones while still keeping portrait fully playable with pinch/scroll zoom or stacked inspect controls!
-  - Minimum `44px × 44px` touch targets on all puzzle buttons (currently `NumericTumblers` up/down arrows are `h-8` = `32px`, below mobile touch comfort — upgrade to `h-11`).
+  - Minimum `44px × 44px` touch targets on all puzzle buttons (currently up/down arrow buttons in `SplitFlapPuzzle`, `PaceClockPuzzle`, and `NumericTumblers` are `h-8` = `32px`, below mobile touch comfort — upgrade to `h-11`).
 
 ---
 

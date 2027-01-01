@@ -1,117 +1,154 @@
-# CHOCHA — Phased Product Roadmap
+# CHOCHA — Product Roadmap
 
-> **Planning Principle:** Phases are gated by **Definition of Done**, not arbitrary calendar deadlines. Solo or lean-team velocity stays sustainable by shipping tight, complete slices rather than sprawling unfinished systems.
+> **Guiding Principle:** Make the **first game (*Nairobi Dispatch*) genuinely excellent** before building an oversized multi-game platform. Milestones advance by **acceptance criteria**, not arbitrary calendar deadlines or assumed team headcount.
 
 ```text
-Phase 0 (Foundation) ──→ Phase 1 (Make Nairobi Dispatch Exceptional)
-                              │
-                              ▼
-                     Phase 2 (The Deeper Mystery)
-                              │
-                              ▼
-                     Phase 3 (Expand the Universe)
-                              │
-                              ▼
-                     Phase 4 (Social & Distribution)
+M1: Docs & Validation → M2: Prototype Corrections → M3: Core Gameplay Polish
+                                                         │
+                                                         ▼
+                                            M4: Narrative & Historical Lock
+                                                         │
+                                                         ▼
+                                            M5: Art, Sound & Atmosphere
+                                                         │
+                                                         ▼
+                                            M6: Playtesting & Accessibility
+                                                         │
+                                                         ▼
+                                            M7: First Public Release
+                                                         │
+                                                         ▼
+                                            M8: Post-Release Review & Case 02
 ```
 
 ---
 
-## Phase 0 — Foundation & Validation *(Current Step)*
-
-- **Objectives:** Audit the existing codebase, formalize product vision & brand decisions, verify core historical facts, and align architecture before writing new features.
-- **Deliverables / Features:**
-  - Full repository audit (`AUD-01` through `AUD-14` documented).
-  - Complete 14-document blueprint in `docs/`.
-  - Founder sign-off on brand identity (`CHOCHA` vs `Nairobi Dispatch`), core MacGuffin, and target platform priorities ([Decisions & Open Questions](./DECISIONS_AND_OPEN_QUESTIONS.md)).
+## Milestone 1 — Documentation & Concept Validation
+- **Deliverables:**
+  - Complete root `README.md` and 13-file `docs/` blueprint grounded in the audited repository.
+  - Verified source registry (`SRC-01`–`SRC-11`) and competitor fact-vs-strategy separation.
+  - Founder sign-off on P0 unresolved decisions in [`DECISIONS_AND_OPEN_QUESTIONS.md`](./DECISIONS_AND_OPEN_QUESTIONS.md) (`D-01` brand, `D-02` name clearance, `D-04` target audience, `D-05` first release scope).
 - **Dependencies:** None.
-- **Estimated Complexity:** Low (documentation & planning).
-- **Risks:** Analysis paralysis delaying actual player testing.
-- **Definition of Done:** Founder approves `DECISIONS_AND_OPEN_QUESTIONS.md` P0 items and greenlights Phase 1 backlog.
-- **Explicitly Deferred:** Any application code edits, new art generation, backend setup, multiplayer.
+- **Acceptance Criteria:**
+  - All P0 decisions marked resolved or deliberately deferred with documented rationale.
+  - No internal documentation contradictions or unverified marketing claims remain active.
+- **Explicit Exclusions:** Zero application code edits, no new artwork generation, no backend setup, no public rebrand.
 
 ---
 
-## Phase 1 — Make *Nairobi Dispatch* Exceptional
-
-- **Objectives:** Fix every real audit bug, elevate puzzle variety and atmosphere across the existing 3 rooms, verify historical accuracy, and deliver a polished, mobile-friendly, replayable standalone game ready for real player testing.
-- **Features & Tasks:**
-  1. **Bug & Copy Fixes (`AUD-01`–`AUD-06`, `AUD-09`, `AUD-12`, `AUD-13`):**
-     - Reconcile `"9 Tactile Puzzles"` vs. `10` mechanisms (fold `shutter_2007` checklist into tactile shutter lock OR update copy accurately).
-     - Fix `hintsUsed` inflation bug + implement **3-tier hint ladder** (Nudge → Method → Direct).
-     - Fix `setTimeExpiredOpen` side effect inside state updater; migrate `App.tsx` to pure `gameReducer.ts` + schema-versioned `localStorage` (`profile` vs `activeRun`).
-     - Add **mobile Room Switcher** (remove `hidden sm:flex` deadlock).
-     - Reset `imageFailed` on room change; switch to ES-imported WebP/JPG assets (subpath-safe).
-     - Correct SGR station elevations, Jamhuri/Uhuru 1963/1964 wording, and March 6, 2007 M-Pesa copy (with brief archival note on STK vs `*334#`).
-     - Make `drawer_2019` an actual unlocked compartment holding `nfc_card`.
-  2. **Modular Refactor (`AUD-07`):** Split 1,339-line `PuzzleModals.tsx` into 1 file per puzzle under `src/content/nairobi-dispatch/puzzles/` + reusable `BaseDialog` with focus trap & keyboard support.
-  3. **Puzzle & Affordance Polish:**
-     - Upgrade `NumericTumblers` arrow hit targets (`h-8` → `h-11` / ≥44px) + add keyboard digit/Enter input.
-     - Enforce intentional item use (Path A select-to-use + Path B low-friction socket picker).
-     - Add 1 tactile/deduction upgrade per room so players aren't just transcribing printed 4-digit codes (e.g., rotary phone detail in 1963, visual split-flap fold in 2007, separate lever pull in 2019).
-  4. **Living Atmosphere & Audio:**
-     - Persist mute + add subtle Web Audio/compressed looping ambient beds per room + recurring 3-note chime motif.
-     - Add subtle flag-driven visual prop overlays (glowing radio needle, live `046 · 111 · 033` board, glowing `01:59:40` clock face).
-     - Add chapter transition cards between rooms.
-  5. **Automated Test Baseline:** Add Vitest unit tests for reducer, save migrations, dependency graph, and zero-soft-lock verification.
-- **Dependencies:** Phase 0 brand/copy decisions (`D-01`, `D-03`).
-- **Estimated Complexity:** Medium.
-- **Risks:** Scope creep into Evidence Board too early; asset regression when splitting components.
-- **Definition of Done:** Zero critical/high bugs, `tsc --noEmit` + `vite build` + unit tests green, playable start-to-finish on desktop + mobile (`375px` width), **5–8 external first-time playtesters** complete the game with median completion 15–30 min and ≥4/5 enjoyment rating.
-- **Explicitly Deferred:** Evidence Board UI, multiple endings, new chapters, accounts/cloud saves, multiplayer.
+## Milestone 2 — Prototype Corrections
+- **Deliverables:**
+  - Fix every verified codebase bug & structural fragility (`AUD-01`–`AUD-15` in [`TECHNICAL_ARCHITECTURE.md`](./TECHNICAL_ARCHITECTURE.md)):
+    - Resolve `9 Tactile Puzzles` vs. 10 implemented puzzle components (`D-07`).
+    - Move `setTimeExpiredOpen(true)` out of the `setSave` updater in `App.tsx:132`.
+    - Fix `hintsUsed` double-counting (`App.tsx:289`) and add idempotent hint tracking.
+    - Make the Room Switcher usable on mobile viewports (`< 640px`, removing `hidden sm:flex` deadlock).
+    - Reset `imageFailed` state when switching rooms (`GameScene.tsx:18`).
+    - Add schema-versioned save validation separating `profile` and `activeRun` in `localStorage`.
+    - Split 1,339-line `PuzzleModals.tsx` into one module per puzzle + reusable `BaseDialog`.
+    - Replace root-relative `/src/assets/images/...` paths with Vite ES imports (subpath-safe).
+    - Make `hs_2019_drawer` accurately reflect unlocking before pickup (`AUD-12`).
+    - Set `package.json` name accurately (pending `D-01`) and establish minimal `Vitest` test baseline for reducer, save migrations, and soft-lock graph check.
+- **Dependencies:** M1 sign-off on `D-01`, `D-05`, and `D-07`.
+- **Acceptance Criteria:**
+  - `npm run lint` (`tsc --noEmit`), `npm run build`, and `Vitest` suite pass cleanly.
+  - Corrupt or outdated `localStorage` payloads recover safely with zero crashes.
+  - Full 3-room path completable on a `375px`-wide mobile viewport.
+- **Explicit Exclusions:** Evidence Board UI, alternate endings, new rooms, accounts, cloud sync, multiplayer.
 
 ---
 
-## Phase 2 — Introduce the Deeper Mystery
-
-- **Objectives:** Transform *Nairobi Dispatch* from a polished 3-room escape into a **memorable, talk-worthy mystery** players investigate and replay.
-- **Features:**
-  - **Recurring Characters & Correspondence:** Muthoni (`M.W.`), Tariq, and Director Ndegwa woven across all 3 eras via layered notes, conflicting accounts, and foreshadowed twists.
-  - **Detective Evidence Board / Case Journal:** Auto-pinned clues, era filters, horizontal contradiction timeline, and optional snap-together **Theory Links**.
-  - **Hidden Discoveries & Collectibles:** 3 hidden Acacia Seals, 6 optional cultural postcards, multi-angle/flip-over inspection on key items/artifacts.
-  - **Multiple Endings (3 total):** *Standard Dispatch*, *The Redacted Truth*, and *The Fourth Envelope (Secret True Ending)*.
-  - **Persistent Profile & Achievements:** 7+ achievements + Archive Gallery + **Spoiler-Free Share Card** (client-side generated PNG/text).
-  - **PWA Offline Support:** Web App Manifest + Service Worker for reliable commuter/mobile play.
-- **Dependencies:** Phase 1 refactored engine + playtest validation of pacing.
-- **Estimated Complexity:** Medium-High.
-- **Risks:** Narrative exposition bloating puzzle pace; Evidence Board feeling overwhelming on small phones.
-- **Definition of Done:** Playtesters organically notice ≥1 cross-era contradiction, ≥30% pursue optional secrets on replay, mobile journal remains crisp and readable at `375px`, zero soft-locks across all 3 endings.
-- **Explicitly Deferred:** New adventures/art packs, backend accounts, leaderboards, co-op.
+## Milestone 3 — Core Gameplay Polish
+- **Deliverables:**
+  - Upgrade tactile & puzzle variety per [`PUZZLE_DESIGN_GUIDELINES.md`](./PUZZLE_DESIGN_GUIDELINES.md):
+    - Replace passive `shutter_2007` checklist if `D-07` selects 9 puzzles; reduce reliance on verbatim 4-digit code transcription.
+    - Implement intentional item usage (select-to-use **plus** low-friction socket prompt for mobile accessibility).
+    - Build the **3-tier progressive hint ladder** (Nudge → Method → Direct).
+    - Add keyboard digit/Enter input and `>=44px` touch targets across `NumericTumblers`, `SplitFlapPuzzle`, and `PaceClockPuzzle`.
+    - Fix `selectedItem` unused prop warnings cleanly.
+- **Dependencies:** M2 modular puzzle structure.
+- **Acceptance Criteria:**
+  - Zero dead clicks or soft-locks across all puzzle paths (verified by automated dependency-graph test).
+  - Every item pickup and use feels responsive on both mouse and touch devices.
+- **Explicit Exclusions:** Cross-chapter crafting, procedural/AI-generated puzzles, leaderboards.
 
 ---
 
-## Phase 3 — Expand the Adventure Universe
-
-- **Objectives:** Prove CHOCHA is a **repeatable anthology engine** by shipping a second full adventure pack reusing the exact `src/engine/` core.
-- **Features:**
-  - **Case 02 (Pick 1 candidate after audience validation):** *The Lamu Ledger* (coastal maritime) **or** *Rift Line 1901* (railway survey) **or** *Karura Zero* (highland forest conservation).
-  - **New Puzzle Archetypes:** Celestial/compass alignment, UV/filter lens overlay, audio-pattern matching (with visual strip), physical weight balancing.
-  - **Optional Sub-Rooms (`parentRoomId`):** Steppable side alcoves and secret vaults inside chapters.
-  - **Optional Cloud Save & Account Sync:** Evaluate only if player retention across devices warrants Supabase/Firebase overhead.
-- **Dependencies:** Phase 2 proven engagement & completion metrics; community/cultural consultations for the chosen Case 02 region.
-- **Estimated Complexity:** High (new bespoke art pipeline + full historical research + soundscapes).
-- **Risks:** Art cost & visual inconsistency across chapters; spreading thin before Case 01 finds its audience.
-- **Definition of Done:** Case 02 ships cleanly inside the same app shell using zero engine rewrites; cross-case continuity Easter egg connects back to *Nairobi Dispatch*.
-- **Explicitly Deferred:** Real-time multiplayer servers, UGC puzzle editors.
-
----
-
-## Phase 4 — Community & Advanced Experiences
-
-- **Objectives:** Amplify word-of-mouth, social play, and multi-platform distribution **only after** strong single-player traction.
-- **Features:**
-  - **Asymmetric 2-Player Co-op Spin-off:** Split-era experience (e.g., Player A operates `1963` telegraph, Player B operates `2007` kiosk over voice/video — code-paired, minimal server relay).
-  - **Community Timed Challenges & Verified Leaderboards:** Thin backend validating completion hashes.
-  - **Additional Distribution:** Wrapped mobile builds (Capacitor / Play Store / App Store) or PC desktop wrapper (Steam / itch.io) depending on audience platform data.
-  - **Case 03+ & Season Finale.**
-- **Dependencies:** Validated audience demand from Phases 1–3.
-- **Estimated Complexity:** High.
-- **Risks:** Premature server/moderation costs, low concurrent player pool for co-op matchmaking.
-- **Definition of Done:** Clear revenue/sustainability model supports ongoing infrastructure before launch.
+## Milestone 4 — Narrative & Historical Verification
+- **Deliverables:**
+  - Correct every historical precision gap logged in [`HISTORICAL_RESEARCH_AND_CULTURAL_INTEGRITY.md`](./HISTORICAL_RESEARCH_AND_CULTURAL_INTEGRITY.md):
+    - Separate **1963 Independence Day (*Uhuru*)** from **1964 Republic Day (*Jamhuri*)**.
+    - Update simplified flag SVG in `ArtifactModal.tsx:41–52` to include symmetrical **shield and crossed white spears**.
+    - Apply resolved **March 6, 2007 M-Pesa framing** (`D-08`: STK menu simulation or explicit modern-vs-2007 note).
+    - Verify and correct **SGR station elevations** (`Syokimau` vs. Nairobi city; `Miritini` vs. `0 m`).
+    - Clarify **Eliud Kipchoge's Oct 12, 2019 `1:59:40`** run as an unofficial exhibition challenge, not an official World Athletics world record.
+    - Verify matatu corridors (`046 · 111 · 033`) and Wangari Maathai quote attribution with local Kenyan reviewers.
+  - *(Conditional on `D-05` = Option B)* Add lightweight **Unsent Ledger** narrative thread (Muthoni, Tariq, Ndegwa notes, optional Evidence Board, hidden Acacia Seals, and alternate endings).
+- **Dependencies:** M1 decisions `D-03` and `D-08`; availability of 2 Kenyan cultural reviewers.
+- **Acceptance Criteria:**
+  - Every real date/symbol/elevation traces to `SRC-xx` in the source registry.
+  - Two independent Kenyan reviewers sign off on tone, accuracy, and respectful separation of history from fiction.
+- **Explicit Exclusions:** Adding fictional villains based on real historical figures; writing Case 02 scripts before Case 01 clears QA.
 
 ---
 
-## 5. Related Documents
+## Milestone 5 — Art, Sound & Atmosphere
+- **Deliverables:**
+  - Convert raster images to optimized `.webp` with `.jpg` fallback (preload next room silently).
+  - Add compositor-only flag-driven **prop state overlays** inside room scenes (lit radio needle, live `046 · 111 · 033` board, glowing `01:59:40` chronograph, unlocked drawer gleam).
+  - Add concise, skippable era transition cards between rooms.
+  - Persist audio mute & volume preferences; add subtle looping **ambient soundscapes** per room + recurring 3-note chime motif + filtered radio static hiss replacing raw sawtooth pings.
+  - Provide visual caption/pulse equivalents for any puzzle-relevant audio cue.
+- **Dependencies:** M2 asset-import refactor; M4 confirmed visual fixes (flag spears, era cards).
+- **Acceptance Criteria:**
+  - Total first-load asset weight stays lean for mobile connections (target ≤1 MB initial viewport payload).
+  - Zero distracting flashes/flickers; full `prefers-reduced-motion` compliance.
+- **Explicit Exclusions:** Migrating to 3D/Three.js, full voice-acting cast, heavy video cutscenes.
+
+---
+
+## Milestone 6 — Playtesting & Accessibility
+- **Deliverables:**
+  - Run silent think-aloud playtests with **6–8 first-time players** (mix of Kenyan and non-Kenyan players per [`QA_AND_PLAYTEST_STRATEGY.md`](./QA_AND_PLAYTEST_STRATEGY.md)).
+  - Execute full accessibility & device matrix (`1440×900`, `1024×768`, `375×812`, keyboard-only, muted audio, colorblind simulation, reduced motion, slow 3G).
+  - Add `Playwright` golden-path E2E smoke test covering full game completion without console errors.
+  - Calibrate `TIMED_LIMIT_SECONDS` (`D-09`) based on actual observed median completion time.
+  - Fix top usability/confusion bottlenecks discovered in playtesting.
+- **Dependencies:** M3–M5 complete.
+- **Acceptance Criteria:**
+  - 0 soft-locks, 0 broken images, 0 console errors across Chrome, Safari, and Firefox.
+  - Median enjoyment ≥ 4.0 / 5.0; `< 15%` reliance on Tier 3 (direct answer) hints.
+  - Full critical path completable via keyboard alone and with audio muted.
+- **Explicit Exclusions:** Public marketing push or paid-storefront submission before playtest gates pass.
+
+---
+
+## Milestone 7 — First Public Release
+- **Deliverables:**
+  - Deploy static production build (zero-cost/low-cost CDN hosting such as Cloudflare Pages, Vercel, or GitHub Pages — subpath verified).
+  - Clean SEO / OpenGraph preview metadata, favicon, and spoiler-free completion share text/card.
+  - Lightweight privacy-respecting error/feedback channel (simple feedback form or email link; no bloated telemetry).
+  - Soft announcement to Kenyan indie game/creative communities and puzzle-game players.
+- **Dependencies:** M6 release gate passed; `D-02` name clearance & `D-06` pricing/distribution decision confirmed.
+- **Acceptance Criteria:**
+  - Live production link loads reliably on mobile and desktop.
+  - Feedback intake works for players to report bugs or typos immediately.
+- **Explicit Exclusions:** Native iOS/Android/Steam wrappers, accounts/cloud saves, multiplayer servers, ad networks.
+
+---
+
+## Milestone 8 — Post-Release Evaluation & Case 02 Planning
+- **Deliverables:**
+  - Review real player feedback, drop-off points, hint usage, and shareability.
+  - Evaluate whether to ship a **Case 01.5 update** (if M7 launched without Phase 2 Evidence Board / alternate endings) **or** greenlight **Case 02** (`D-10`: *The Lamu Ledger*, *Rift Line 1901*, *Karura Zero*, *Gikomba After Hours*, or *Museum Night Shift*).
+  - Only *after* proven repeat-player demand: evaluate optional cloud saves, PWA offline polish, regional store packaging, and asymmetric 2-player co-op experiments.
+- **Dependencies:** Sufficient live post-release feedback from M7.
+- **Acceptance Criteria:** Evidence-based Go / No-Go memo deciding next investment using real player signals rather than assumptions.
+- **Explicit Exclusions:** Premature MMO/platform infrastructure, unvalidated subscription billing.
+
+---
+
+## Related Documents
+- [Decisions & Open Questions](./DECISIONS_AND_OPEN_QUESTIONS.md)
 - [QA & Playtest Strategy](./QA_AND_PLAYTEST_STRATEGY.md)
 - [Technical Architecture](./TECHNICAL_ARCHITECTURE.md)
-- [Decisions & Open Questions](./DECISIONS_AND_OPEN_QUESTIONS.md)

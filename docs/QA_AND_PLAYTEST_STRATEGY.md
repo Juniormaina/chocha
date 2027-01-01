@@ -64,8 +64,8 @@ Automated tests prove code doesn't crash; **only unprompted humans prove a puzzl
 
 ---
 
-## 4. Phase 1 Acceptance Criteria (Release Gate)
-- [ ] All 14 audit items (`AUD-01`–`AUD-14`) resolved or formally waived in `DECISIONS_AND_OPEN_QUESTIONS.md`.
+## 4. Milestone 6 Acceptance Criteria (Pre-Release Gate)
+- [ ] All 15 audit items (`AUD-01`–`AUD-15`) resolved or formally waived in `DECISIONS_AND_OPEN_QUESTIONS.md`.
 - [ ] `npm run lint`, `npm run build`, Vitest suite, and Playwright golden path all pass.
 - [ ] At least 6 first-time playtesters finish the game with **0 soft-locks** and **<15% reliance on Tier 3 hints**.
 - [ ] Median playtest rating ≥ **4.0 / 5.0** on *"fun"* and *"would recommend to a friend."*
