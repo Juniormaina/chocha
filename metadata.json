@@ -1,0 +1,6 @@
+{
+  "name": "Nairobi Dispatch",
+  "description": "A three-room illustrated escape game inspired by pivotal moments in Kenyan history, from 1963 midnight independence to Nairobi's modern terminus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
